@@ -43,4 +43,4 @@ This tool allows recruiters and collaborators to "chat" with my portfolio. Beyon
 
 ## 📝 Author
 
-Marina Hilken – Designer with a fascination for interaction and experience design.
+Marina Hi – Designer with a fascination for interaction and experience design.
